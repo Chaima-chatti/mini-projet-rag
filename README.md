@@ -51,7 +51,7 @@ de donner cette même phrase quand le contexte ne contient pas la réponse.
 
 ## Installation
 
-1. Installer Python 3.10+ et [Ollama](https://ollama.com/download).
+1. Installer Python 3.10 ou plus récent et [Ollama](https://ollama.com/download).
 2. Télécharger les modèles :
    ```bash
    ollama pull bge-m3
